@@ -1348,7 +1348,7 @@
    "date_tw": "2026-11-10 21:30",
    "sort_key": "2026-11-10T21:30:00+08:00",
    "forecast": "0.2%",
-   "previous": "0.3%",
+   "previous": "0.5%",
    "actual": "0.3%",
    "surprise": {
     "delta": "+0.1",
@@ -1571,7 +1571,7 @@
    "title": "Core Inflation Rate MoM（Nov. 2026）",
    "date_tw": "2026-12-10 21:30",
    "sort_key": "2026-12-10T21:30:00+08:00",
-   "forecast": "",
+   "forecast": "0.2%",
    "previous": "0.3%",
    "actual": "",
    "surprise": null
@@ -1582,7 +1582,7 @@
    "title": "Inflation Rate MoM（Nov. 2026）",
    "date_tw": "2026-12-10 21:30",
    "sort_key": "2026-12-10T21:30:00+08:00",
-   "forecast": "",
+   "forecast": "0%",
    "previous": "0.4%",
    "actual": "",
    "surprise": null
