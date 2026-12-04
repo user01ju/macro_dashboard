@@ -1480,9 +1480,9 @@
    "sort_key": "2026-11-25T21:30:00+08:00",
    "forecast": "200K",
    "previous": "202K",
-   "actual": "189K",
+   "actual": "191K",
    "surprise": {
-    "delta": "-11K",
+    "delta": "-9K",
     "verdict": "below",
     "good": true
    }
@@ -1523,9 +1523,13 @@
    "date_tw": "2026-12-03 21:30",
    "sort_key": "2026-12-03T21:30:00+08:00",
    "forecast": "195K",
-   "previous": "189K",
-   "actual": "",
-   "surprise": null
+   "previous": "191K",
+   "actual": "181K",
+   "surprise": {
+    "delta": "-14K",
+    "verdict": "below",
+    "good": true
+   }
   },
   "us_nfp|Average Hourly Earnings MoM|2026-11": {
    "indicator": "us_nfp",
@@ -1600,7 +1604,7 @@
    "date_tw": "2026-12-10 21:30",
    "sort_key": "2026-12-10T21:30:00+08:00",
    "forecast": "",
-   "previous": "",
+   "previous": "181K",
    "actual": "",
    "surprise": null
   },
@@ -1656,6 +1660,17 @@
    "sort_key": "2026-12-23T21:30:00+08:00",
    "forecast": "",
    "previous": "0.3%",
+   "actual": "",
+   "surprise": null
+  },
+  "us_claims|Initial Jobless Claims|2026-12-19": {
+   "indicator": "us_claims",
+   "ref": "2026-12-19",
+   "title": "Initial Jobless Claims（w/o Dec. 14, 2026）",
+   "date_tw": "2026-12-24 21:30",
+   "sort_key": "2026-12-24T21:30:00+08:00",
+   "forecast": "",
+   "previous": "",
    "actual": "",
    "surprise": null
   }
