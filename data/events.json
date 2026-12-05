@@ -1280,10 +1280,10 @@
    "date_tw": "2026-11-06 21:30",
    "sort_key": "2026-11-06T21:30:00+08:00",
    "forecast": "65K",
-   "previous": "60K",
-   "actual": "165K",
+   "previous": "3K",
+   "actual": "144K",
    "surprise": {
-    "delta": "+100K",
+    "delta": "+79K",
     "verdict": "above",
     "good": null
    },
