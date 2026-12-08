@@ -1621,7 +1621,7 @@
    "title": "Initial Jobless Claims（w/o Nov. 30, 2026）",
    "date_tw": "2026-12-10 21:30",
    "sort_key": "2026-12-10T21:30:00+08:00",
-   "forecast": "190K",
+   "forecast": "191K",
    "previous": "181K",
    "actual": "",
    "surprise": null
@@ -1665,7 +1665,7 @@
    "title": "Core PCE Price Index YoY（Nov. 2026）",
    "date_tw": "2026-12-23 21:30",
    "sort_key": "2026-12-23T21:30:00+08:00",
-   "forecast": "",
+   "forecast": "3.3%",
    "previous": "3.3%",
    "actual": "",
    "surprise": null
@@ -1676,7 +1676,7 @@
    "title": "Core PCE Price Index MoM（Nov. 2026）",
    "date_tw": "2026-12-23 21:30",
    "sort_key": "2026-12-23T21:30:00+08:00",
-   "forecast": "",
+   "forecast": "0.2%",
    "previous": "0.3%",
    "actual": "",
    "surprise": null
