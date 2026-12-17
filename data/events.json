@@ -1689,9 +1689,13 @@
    "date_tw": "2026-12-17 21:30",
    "sort_key": "2026-12-17T21:30:00+08:00",
    "forecast": "195K",
-   "previous": "193K",
-   "actual": "",
-   "surprise": null
+   "previous": "195K",
+   "actual": "181K",
+   "surprise": {
+    "delta": "-14K",
+    "verdict": "below",
+    "good": true
+   }
   },
   "us_pce|Core PCE Price Index YoY|2026-11": {
    "indicator": "us_pce",
@@ -1722,7 +1726,7 @@
    "date_tw": "2026-12-24 21:30",
    "sort_key": "2026-12-24T21:30:00+08:00",
    "forecast": "",
-   "previous": "",
+   "previous": "181K",
    "actual": "",
    "surprise": null
   },
