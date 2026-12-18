@@ -1641,9 +1641,9 @@
    "sort_key": "2026-12-10T21:30:00+08:00",
    "forecast": "191K",
    "previous": "181K",
-   "actual": "193K",
+   "actual": "195K",
    "surprise": {
-    "delta": "+2K",
+    "delta": "+4K",
     "verdict": "above",
     "good": false
    }
