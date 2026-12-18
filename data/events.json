@@ -1763,6 +1763,17 @@
    "previous": "55.4",
    "actual": "",
    "surprise": null
+  },
+  "us_claims|Initial Jobless Claims|2027-01-02": {
+   "indicator": "us_claims",
+   "ref": "2027-01-02",
+   "title": "Initial Jobless Claims（w/o Dec. 28, 2026）",
+   "date_tw": "2027-01-07 21:30",
+   "sort_key": "2027-01-07T21:30:00+08:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "surprise": null
   }
  }
 }
