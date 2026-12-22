@@ -7,7 +7,7 @@ import os
 from collections import defaultdict
 from datetime import datetime, timezone
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 
 SYSTEM = (
     "你是台股/美股總經分析師。使用者是量化投資專家，繁體中文、terse、先講結論。"
@@ -48,7 +48,7 @@ def run(events, indicators_by_id):
         try:
             resp = client.beta.messages.create(
                 model=MODEL,
-                # max_tokens 是 thinking + 正文的共用上限（Opus 5.5 思考恆開），
+                # max_tokens 是 thinking + 正文的共用上限（Opus 5.6 思考恆開），
                 # 給寬一點：觸頂會被下面的 max_tokens 檢查丟掉、白付一次。
                 # effort medium：SYSTEM 已把判讀邏輯寫死，這裡不需要深度推理。
                 max_tokens=16000,

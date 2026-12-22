@@ -20,7 +20,7 @@ fetchers/
   mof_tw.py               台灣出口 NTD 序列（關務署 open data CSV，只餵趨勢圖）
   tsmc.py                 台積電月營收（TWSE openapi + FinMind 冷啟動回補）
 processors/surprise.py    落差計算 + 好壞方向標記
-analysis/ai_analysis.py   公布後當次分析（claude-opus-5，同指標同日打包一次呼叫）
+analysis/ai_analysis.py   公布後當次分析（claude-opus-5-6，同指標同日打包一次呼叫）
 generator/                Jinja2 → output/index.html（行事曆 / 近期公布 / 邏輯卡+圖）
 manual/overrides.json     手動補值（台積電法說日期、任意事件修正）
 output/data/*.json        狀態，靠 gh-pages 在 CI runner 間持久化
