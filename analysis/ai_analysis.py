@@ -76,6 +76,7 @@ def run(events, indicators_by_id):
         for _, ev in items:
             ev["ai_analysis"] = text
             ev["analyzed_at"] = ts
+            ev["analyzed_actual"] = ev["actual"]
         calls += 1
         print(f"[ai] {ind_id} {date} 分析完成")
     return calls

@@ -51,10 +51,21 @@ def apply_overrides(events, overrides):
             })
         for f in ("forecast", "actual", "previous", "title", "date_tw"):
             if fields.get(f):
-                if f == "actual" and fields[f] != target.get("actual"):
-                    target.pop("ai_analysis", None)  # 換了實際值就重新分析
-                    target.pop("analyzed_at", None)  # 時間戳也要清，否則指向已作廢的分析
                 target[f] = fields[f]
+
+
+def invalidate_stale_analysis(events):
+    """actual 跟判讀當時的不同（來源修正 / 手動覆蓋）→ 作廢，讓 AI 重新分析。
+
+    要放在所有寫入之後比對：以前寫在 apply_overrides 裡，但 upsert 每輪都先把來源原值寫回，
+    覆蓋值永遠「跟現值不同」→ 每輪作廢、每輪重打 API；而來源自己修正 actual 時反而不會作廢。
+    """
+    for ev in events.values():
+        if not ev.get("ai_analysis"):
+            continue
+        if ev.setdefault("analyzed_actual", ev.get("actual")) != ev.get("actual"):  # 舊事件沒這欄 → 視為現值
+            for f in ("ai_analysis", "analyzed_at", "analyzed_actual"):
+                ev.pop(f, None)
 
 
 def main():
@@ -86,6 +97,7 @@ def main():
 
     # 4. 手動覆蓋（美元計價出口、法說重點等）
     apply_overrides(events, overrides)
+    invalidate_stale_analysis(events)
 
     # 5. surprise 計算
     for ev in events.values():
