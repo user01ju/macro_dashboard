@@ -1778,8 +1778,15 @@
    "sort_key": "2026-12-23T21:30:00+08:00",
    "forecast": "3.4%",
    "previous": "3.3%",
-   "actual": "",
-   "surprise": null
+   "actual": "3.4%",
+   "surprise": {
+    "delta": "+0",
+    "verdict": "inline",
+    "good": null
+   },
+   "ai_analysis": "**零 surprise，不構成交易訊號：月增降溫但年增回升至 3.4%，Fed 沒有新的降息理由，也沒有轉鷹的新證據。**\n\nCore MoM 0.2% 符合預期，低於前值 0.3%，年化約 2.4%，單月動能已較接近 2% 目標。YoY 由 3.3% 升至 3.4%，與月增放緩並存，主要反映去年同期低基期與四捨五入，不宜解讀為再加速。但 3.4% 仍高出目標 1.4 個百分點，單月 0.2% 不足以確認趨勢。\n\nCPI→PCE 映射已提前定價，這次也沒有出現房租/醫療權重背離的獨立意外，利率預期理應幾乎不動。對美股中性：月增降溫限制殖利率上行，年增偏高則壓住降息想像與估值擴張空間。若當日波動明顯，應先歸因於同日其他數據或聖誕節前的薄量，而非 PCE。\n\n對台股無獨立傳導，電子權值股仍看美債殖利率、美元/台幣與費半，外資不會因這筆數據改變方向。後續關鍵是 Core MoM 能否連續維持 0.2% 以下，若成立，將有利降息預期升溫與外資回補科技股（高度推測）；若重回 0.3% 以上，高利率維持更久的定價會再壓抑高估值 AI 族群。",
+   "analyzed_at": "2026-12-23T19:03:28+00:00",
+   "analyzed_actual": "3.4%"
   },
   "us_pce|Core PCE Price Index MoM|2026-11": {
    "indicator": "us_pce",
@@ -1789,8 +1796,15 @@
    "sort_key": "2026-12-23T21:30:00+08:00",
    "forecast": "0.2%",
    "previous": "0.3%",
-   "actual": "",
-   "surprise": null
+   "actual": "0.2%",
+   "surprise": {
+    "delta": "+0",
+    "verdict": "inline",
+    "good": null
+   },
+   "ai_analysis": "**零 surprise，不構成交易訊號：月增降溫但年增回升至 3.4%，Fed 沒有新的降息理由，也沒有轉鷹的新證據。**\n\nCore MoM 0.2% 符合預期，低於前值 0.3%，年化約 2.4%，單月動能已較接近 2% 目標。YoY 由 3.3% 升至 3.4%，與月增放緩並存，主要反映去年同期低基期與四捨五入，不宜解讀為再加速。但 3.4% 仍高出目標 1.4 個百分點，單月 0.2% 不足以確認趨勢。\n\nCPI→PCE 映射已提前定價，這次也沒有出現房租/醫療權重背離的獨立意外，利率預期理應幾乎不動。對美股中性：月增降溫限制殖利率上行，年增偏高則壓住降息想像與估值擴張空間。若當日波動明顯，應先歸因於同日其他數據或聖誕節前的薄量，而非 PCE。\n\n對台股無獨立傳導，電子權值股仍看美債殖利率、美元/台幣與費半，外資不會因這筆數據改變方向。後續關鍵是 Core MoM 能否連續維持 0.2% 以下，若成立，將有利降息預期升溫與外資回補科技股（高度推測）；若重回 0.3% 以上，高利率維持更久的定價會再壓抑高估值 AI 族群。",
+   "analyzed_at": "2026-12-23T19:03:28+00:00",
+   "analyzed_actual": "0.2%"
   },
   "us_claims|Initial Jobless Claims|2026-12-19": {
    "indicator": "us_claims",
@@ -1800,8 +1814,12 @@
    "sort_key": "2026-12-23T21:30:00+08:00",
    "forecast": "190K",
    "previous": "181K",
-   "actual": "",
-   "surprise": null
+   "actual": "181K",
+   "surprise": {
+    "delta": "-9K",
+    "verdict": "below",
+    "good": true
+   }
   },
   "us_claims|Initial Jobless Claims|2026-12-26": {
    "indicator": "us_claims",
@@ -1809,8 +1827,8 @@
    "title": "Initial Jobless Claims（w/o Dec. 21, 2026）",
    "date_tw": "2026-12-31 21:30",
    "sort_key": "2026-12-31T21:30:00+08:00",
-   "forecast": "",
-   "previous": "",
+   "forecast": "190K",
+   "previous": "181K",
    "actual": "",
    "surprise": null
   },
@@ -1877,7 +1895,7 @@
    "title": "Non Farm Payrolls（Dec. 2026）",
    "date_tw": "2027-01-08 21:30",
    "sort_key": "2027-01-08T21:30:00+08:00",
-   "forecast": "63K",
+   "forecast": "70K",
    "previous": "-6K",
    "actual": "",
    "surprise": null
