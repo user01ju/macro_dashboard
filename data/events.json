@@ -1506,7 +1506,7 @@
    "date_tw": "2026-11-25 21:30",
    "sort_key": "2026-11-25T21:30:00+08:00",
    "forecast": "3.2%",
-   "previous": "3.1%",
+   "previous": "3.2%",
    "actual": "3.3%",
    "surprise": {
     "delta": "+0.1",
@@ -1524,7 +1524,7 @@
    "date_tw": "2026-11-25 21:30",
    "sort_key": "2026-11-25T21:30:00+08:00",
    "forecast": "0.3%",
-   "previous": "0.3%",
+   "previous": "0.4%",
    "actual": "0.3%",
    "surprise": {
     "delta": "+0",
