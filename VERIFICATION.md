@@ -89,7 +89,7 @@ exit code：`0` 全過（或只有 SKIP）／`1` 至少一條 FAIL／`2` 沒 FAI
 
 ## Cross-repo
 
-本 repo 資料源（TV / FRED / 關務署）與其他三個台股專案不重疊，**不參與 cross-repo 互驗**；FRED 即為本專案的獨立第二源。
+本 repo 資料源（TV / FRED / 財政部）與其他三個台股專案不重疊，**不參與 cross-repo 互驗**；FRED 即為本專案的獨立第二源。
 
 ## 沒做的
 

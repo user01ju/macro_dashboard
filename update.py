@@ -83,7 +83,7 @@ def main():
     except Exception as e:  # noqa: BLE001
         print(f"[tv] 失敗（沿用既有 events）: {e}")
 
-    # 2. 關務署出口序列（只餵趨勢圖；頭條數字走 TradingView）
+    # 2. 財政部出口序列（只餵趨勢圖；頭條數字走 TradingView）
     try:
         mof_series = mof_tw.fetch()
     except Exception as e:  # noqa: BLE001
@@ -118,7 +118,7 @@ def main():
         rows = [r for r in mof_series if r["yoy"] is not None][-36:]
         charts["tw_exports"] = {
             "labels": [r["ym"] for r in rows],
-            "datasets": [{"label": "出口 YoY %（NTD）", "data": [r["yoy"] for r in rows]}],
+            "datasets": [{"label": "出口 YoY %（USD）", "data": [r["yoy"] for r in rows]}],
         }
     if tsmc_series:
         rows = [r for r in tsmc_series if r.get("yoy") is not None][-36:]

@@ -65,7 +65,7 @@ MIN_WEEKLY_EVENTS_PER_MONTH = 3
 # 公布後多久還沒 AI 判讀就算異常（workflow 每 3 小時一次，兩輪沒補上就有問題）。
 AI_COVERAGE_GRACE_HOURS = 8
 
-# 趨勢圖最新一點可以有多舊（FRED 落後 1–2 月、關務署落後 1–2 月都正常）。
+# 趨勢圖最新一點可以有多舊（FRED 落後 1–2 月、台灣出口約落後 1 個月都正常）。
 CHART_STALE_DAYS = 120
 
 # index.html 的「更新於」時間可以有多舊（每 3 小時一次；排程延遲/暫停時才會超過）。

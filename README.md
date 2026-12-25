@@ -17,7 +17,7 @@ indicators.yml            指標註冊表（新增指標 = 加一段 config，�
 fetchers/
   tradingview.py          行事曆 + forecast/actual/previous（美系全項 + 台灣出口美元 YoY）
   fred.py                 歷史序列（fredgraph.csv，免 API key）→ 趨勢圖
-  mof_tw.py               台灣出口 NTD 序列（關務署 open data CSV，只餵趨勢圖）
+  mof_tw.py               台灣出口美元序列（財政部統計資料庫 CSV，只餵趨勢圖）
   tsmc.py                 台積電月營收（TWSE openapi + FinMind 冷啟動回補）
 processors/surprise.py    落差計算 + 好壞方向標記
 analysis/ai_analysis.py   公布後當次分析（claude-opus-5-6，同指標同日打包一次呼叫）
@@ -84,7 +84,7 @@ AI 呼叫量：每組（指標 × 公布日）只呼叫一次，`analyzed_at` �
   ForexFactory 免費 feed 無 actual 欄位、DBnomics ISM 資料損壞、TE guest API 不含美台）。
 - **ISM 歷史圖**：FRED 無此序列（ISM 專有資料），從 TV actual 隨時間累積。
 - **台積電月營收**：TWSE openapi 只回最新月，歷史靠 FinMind 冷啟動回補 + 逐月累積；無市場 consensus，只 vs 前值。
-- 趨勢圖的台灣出口用關務署 NTD 序列（歷史長），與行事曆的美元 YoY 頭條在匯率大幅波動時有落差。
+- 趨勢圖的台灣出口用財政部統計資料庫的美元序列，與行事曆頭條同口徑。關務署 open data 自 2026-11-30 起從 GitHub Actions 連不到，已停用。
 - **`ECONOMICS:USINTR` ticker 掛在所有 Fed 官員演講/Beige Book 上**，FOMC 那段用 ticker + title 雙條件過濾，
   新增 Fed 相關事件時要照做，否則會撈進幾十筆噪音。
 - 評估過不加：**台灣 CPI**（台股非通膨交易市場；TV 上無 forecast，算不出 surprise）。
