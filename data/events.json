@@ -1851,7 +1851,7 @@
    "title": "ISM Manufacturing PMI（Dec. 2026）",
    "date_tw": "2027-01-05 23:00",
    "sort_key": "2027-01-05T23:00:00+08:00",
-   "forecast": "55",
+   "forecast": "55.1",
    "previous": "55.4",
    "actual": "",
    "surprise": null
@@ -1895,7 +1895,7 @@
    "title": "Non Farm Payrolls（Dec. 2026）",
    "date_tw": "2027-01-08 21:30",
    "sort_key": "2027-01-08T21:30:00+08:00",
-   "forecast": "70K",
+   "forecast": "67K",
    "previous": "-6K",
    "actual": "",
    "surprise": null
