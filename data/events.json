@@ -1763,9 +1763,9 @@
    "sort_key": "2026-12-17T21:30:00+08:00",
    "forecast": "195K",
    "previous": "195K",
-   "actual": "181K",
+   "actual": "180K",
    "surprise": {
-    "delta": "-14K",
+    "delta": "-15K",
     "verdict": "below",
     "good": true
    }
@@ -1813,10 +1813,10 @@
    "date_tw": "2026-12-23 21:30",
    "sort_key": "2026-12-23T21:30:00+08:00",
    "forecast": "190K",
-   "previous": "181K",
-   "actual": "181K",
+   "previous": "180K",
+   "actual": "182K",
    "surprise": {
-    "delta": "-9K",
+    "delta": "-8K",
     "verdict": "below",
     "good": true
    }
@@ -1965,6 +1965,17 @@
    "title": "Initial Jobless Claims（w/o Jan. 4, 2027）",
    "date_tw": "2027-01-14 21:30",
    "sort_key": "2027-01-14T21:30:00+08:00",
+   "forecast": "",
+   "previous": "",
+   "actual": "",
+   "surprise": null
+  },
+  "us_claims|Initial Jobless Claims|2027-01-16": {
+   "indicator": "us_claims",
+   "ref": "2027-01-16",
+   "title": "Initial Jobless Claims（w/o Jan. 11, 2027）",
+   "date_tw": "2027-01-21 21:30",
+   "sort_key": "2027-01-21T21:30:00+08:00",
    "forecast": "",
    "previous": "",
    "actual": "",
